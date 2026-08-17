@@ -1,0 +1,62 @@
+[
+  {
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "Google AI",
+    "url": "https://blog.google/technology/ai/rss/",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/feed.xml",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "MIT Tech Review",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "TechCrunch AI",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "VentureBeat AI",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "arXiv cs.AI",
+    "url": "http://export.arxiv.org/rss/cs.AI",
+    "lang": "en",
+    "keywords": []
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "lang": "en",
+    "keywords": []
+  }
+]

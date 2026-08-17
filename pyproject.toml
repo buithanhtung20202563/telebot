@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "telebot"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "feedparser>=6.0.14",
+    "httpx>=0.28.1",
+    "playwright>=1.60.0",
+    "python-dotenv>=1.2.3",
+    "python-telegram-bot[job-queue]>=22.8",
+]
+
+[project.scripts]
+ai-news-bot = "ai_news_bot.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_news_bot"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.3",
+    "ty>=0.0.72",
+]
